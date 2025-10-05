@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Southern Manpower Agency - Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lora&family=Libre+Franklin:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">Southern Manpower Agency</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="index.html" id="nav-home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html" id="nav-about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html" id="nav-services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html" id="nav-contact">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html" id="nav-gallery">Gallery</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero text-center py-5">
+  <div class="container">
+    <h1>Southern Manpower Agency</h1>
+    <p>Empowering Businesses with Skilled Manpower and Security</p>
+    <a href="contact.html" class="btn btn-primary btn-lg mt-3">Get in Touch</a>
+    
+    <!-- Hero Image -->
+    <div class="text-center my-4">
+      <img src="images/hero.jpg" class="img-fluid image-spacing" alt="Hero Image">
+    </div>
+  </div>
+</section>
+
+<!-- About Snapshot -->
+<section class="about-section py-5">
+  <div class="container">
+    <div class="row align-items-center my-4">
+      <div class="col-md-6">
+        <!-- Snapshot Image -->
+        <img src="images/snapshot1.jpg" class="img-fluid image-spacing" alt="Snapshot Image">
+      </div>
+      <div class="col-md-6">
+        <h2 class="section-title">About Snapshot</h2>
+        <p>At Southern Manpower Agency, we deliver dependable manpower and security services for businesses of all sizes. With a strong foundation in discipline, professionalism, and workforce management, we ensure every client gets the right personnel for the right role.</p>
+        <ul>
+          <li>Trained & reliable personnel</li>
+          <li>Client-centric solutions</li>
+          <li>Quality & compliance focused</li>
+          <li>Strong workforce network</li>
+        </ul>
+        <a href="services.html" class="btn btn-primary btn-lg mt-3">Explore Our Services</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Why Partner With Us -->
+<section class="about-section bg-light py-5 text-center">
+  <div class="container">
+    <h2 class="section-title mb-4">Why Partner With Us</h2>
+    <p>Looking for manpower or security services for your organization? Partner with Southern Manpower Agency for trusted workforce support. Our team is trained, reliable, and client-focused, ensuring your business operations run smoothly and securely.</p>
+    <a href="contact.html" class="btn btn-primary btn-lg mt-3">Contact Us</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="py-4 text-center bg-dark text-white">
+  <p>&copy; 2025 Southern Manpower Agency. All Rights Reserved.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Active link script -->
+<script>
+const currentPage = location.pathname.split("/").pop();
+document.querySelectorAll('.navbar-nav .nav-link').forEach(link => {
+  if(link.getAttribute('href') === currentPage){
+    link.classList.add('active');
+  }
+});
+</script>
+
+</body>
+</html>

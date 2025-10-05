@@ -1,0 +1,151 @@
+/* General Body */
+body {
+    font-family: 'Lora', serif;
+    background-color: #f0fdf4; /* light greenish background for all pages */
+    color: #333;
+    line-height: 1.7;
+}
+
+/* Navbar */
+.navbar-brand {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 1.8rem;
+    color: #0a5d3e !important;
+}
+
+.nav-link {
+    font-family: 'Libre Franklin', sans-serif;
+    font-weight: 600;
+    margin-right: 15px;
+    color: #0a5d3e !important;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #064f2a !important;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 100px 0 60px 0;
+    background-color: #e6f4ea;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    font-weight: 700;
+    color: #0a5d3e;
+}
+
+.hero p {
+    font-family: 'Lora', serif;
+    font-size: 1.25rem;
+    margin-top: 10px;
+}
+
+.hero .btn-primary {
+    background-color: #0a5d3e;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1.1rem;
+}
+
+.hero .btn-primary:hover {
+    background-color: #064f2a;
+}
+
+/* Sections */
+.about-section {
+    padding: 60px 0;
+    background-color: #f0fdf4;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #0a5d3e;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.subheading {
+    font-family: 'Libre Franklin', sans-serif;
+    font-weight: 600;
+    color: #0a5d3e;
+    margin-bottom: 15px;
+}
+
+/* Buttons */
+.btn-primary {
+    font-family: 'Libre Franklin', sans-serif;
+    font-weight: 600;
+    background-color: #0a5d3e;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #064f2a;
+}
+
+/* Footer */
+footer {
+    background-color: #064f2a;
+    color: white;
+    padding: 30px 0;
+    text-align: center;
+}
+
+/* Images */
+.image-spacing {
+    margin-bottom: 20px; /* spacing between images */
+    border-radius: 8px;  /* rounded corners */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* smooth hover */
+}
+
+.image-spacing:hover {
+    transform: scale(1.05); /* slightly enlarge */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3); /* shadow effect */
+    cursor: pointer;
+}
+/* Navbar active link color */
+.navbar-nav .nav-link.active {
+    color: #28a745 !important; /* Green */
+    font-weight: 600;
+}
+
+/* Service Boxes */
+.service-box {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.2);
+}
+
+/* Contact Form */
+form .form-control {
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+}

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Southern Manpower Agency - Services</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lora&family=Libre+Franklin:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">Southern Manpower Agency</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link active" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Services Section -->
+<section class="about-section">
+  <div class="container py-5">
+    <h2 class="section-title text-center mb-5">Our Services – Tailored for Your Business Needs</h2>
+
+    <div class="row mb-4">
+      <div class="col-md-6">
+        <div class="service-box">
+          <h3>Security Services</h3>
+          <p>Trained security guards and supervisors for offices, IT companies, industries, institutions, and commercial spaces. We deploy specialized ex-servicemen for high-standard security requirements, ensuring safety, vigilance, and adherence to protocols at all times. Our personnel are trained in emergency handling, surveillance, and client-specific security strategies.</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="service-box">
+          <h3>Industrial & Corporate Manpower</h3>
+          <p>Skilled, semi-skilled, and unskilled workers supplied according to client specifications. Available for temporary, permanent, or contractual assignments, our workforce is carefully selected, trained, and monitored to meet the operational and productivity standards of your organization.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="row mb-4">
+      <div class="col-md-6">
+        <div class="service-box">
+          <h3>Facility Management & Support Services</h3>
+          <p>Housekeeping, maintenance, administrative, and operational support personnel to ensure smooth day-to-day operations for offices, factories, and commercial units. Our teams are equipped with the latest techniques and tools to maintain hygiene, safety, and operational efficiency.</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="service-box">
+          <h3>Custom Workforce Solutions</h3>
+          <p>Tailored staffing solutions based on company requirements. We provide flexible deployment of personnel who integrate seamlessly into client operations, with training and supervision designed to optimize productivity, compliance, and overall workforce effectiveness.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-5">
+      <h4 class="subheading mb-3">Why Partner With Us</h4>
+      <p>Experienced and professional workforce. Compliance with all legal and operational standards. Efficient and reliable staffing solutions. Commitment to client satisfaction.</p>
+      <a href="contact.html" class="btn btn-primary btn-lg mt-3">Request Our Services</a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>&copy; 2025 Southern Manpower Agency. All Rights Reserved.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Active link highlighting -->
+<script>
+const currentPage = location.pathname.split("/").pop();
+document.querySelectorAll('.navbar-nav .nav-link').forEach(link => {
+  if(link.getAttribute('href') === currentPage){
+    link.classList.add('active');
+  }
+});
+</script>
+
+</body>
+</html>
